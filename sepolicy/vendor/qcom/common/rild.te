@@ -38,3 +38,5 @@ set_prop(rild, vendor_xlat_prop)
 allow rild proc_qtaguid_stat:file r_file_perms;
 
 hal_server_domain(rild, hal_secure_element)
+
+binder_call(rild, qtidataservices_app)
