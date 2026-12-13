@@ -26,3 +26,5 @@ get_prop(qtelephony, public_vendor_default_prop)
 set_prop(qtelephony, ims_prop)
 
 dontaudit qtelephony property_socket:sock_file write;
+
+dontaudit qtelephony default_prop:file read;
